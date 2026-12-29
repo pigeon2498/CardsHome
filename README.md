@@ -10,4 +10,5 @@ A simple card-style home screen for Android projectors (Android 5.0+). Built for
 
     adb uninstall com.cards.home
 
-(It could work on other Andriod projectors but none have been tested)
+
+(It could work on other Andriod projectors but none have been tested and you will need to be in developer mode)
