@@ -11,6 +11,6 @@ A simple card-style home screen for Android projectors (Android 5.0+). Built for
     adb uninstall com.cards.home
 
 **IMPORTANT**
-It hasnt been tested on any other projectors besides the HY300 Pro, therefore could work on other Andriod projectors but im not entirely sure.
+It hasnt been tested on any other projectors besides the HY300 Pro, therefore could work on other Android projectors but im not entirely sure.
 
 All that has been tested so far is macos (im working on a linux and windows way)
