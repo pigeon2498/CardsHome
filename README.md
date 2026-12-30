@@ -1,16 +1,27 @@
-# CardsHome
+# CardsHome Projector Toolkit
 
-A simple card-style home screen for Android projectors (Android 5.0+). Built for an HY300Pro but works with anything among the HY300 family on Android 11. Written with help from Claude.
+A Python ADB toolkit for customising HY300Pro-style Android projectors.
 
-## Install
+### Features
+- Install CardsHome and supporting apps.
+- Install SmartTube and AirPlay.
+- Disable or remove selected preinstalled apps.
+- Back up projector storage.
+- Undo changes and restore apps.
 
-    adb install CardsHome.apk
+### Requirements
+- Python 3
+- ADB enabled on the projector.
+- Computer and projector on the same network.
 
-## Remove
+### Usage
 
-    adb uninstall com.cards.home
+```bash
+python3 cardshome_toolkit.py [PROJECTOR-IP]
+```
 
-**IMPORTANT**
-It hasnt been tested on any other projectors besides the HY300 Pro, therefore could work on other Android projectors but im not entirely sure.
+Follow the on-screen menu and accept the ADB authorisation prompt on your projector.
 
-All that has been tested so far is macos (im working on a linux and windows way)
+**Note:** Primarily designed for HY300Pro-style projectors. Backups cover user storage, not the full firmware.entirely sure.
+
+All that has been tested so far is macos (im working on a windows way)
